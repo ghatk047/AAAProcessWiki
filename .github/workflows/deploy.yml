@@ -1,4 +1,4 @@
-name: Deploy AAA-CAA Wiki to GitHub Pages
+name: Deploy ALPHA-Alpha CA Wiki to GitHub Pages
 
 on:
   push:
