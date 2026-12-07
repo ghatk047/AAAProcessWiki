@@ -1,4 +1,4 @@
-/* AAA / CAA Process Wiki — wiki.css */
+/* Alpha Process Wiki — wiki.css */
 :root {
   --navy:   #003087;
   --red:    #dc2626;
@@ -91,8 +91,8 @@ a:hover { text-decoration: underline; }
 .nav-org-dot {
   width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
 }
-.nav-org-dot.aaa    { background: #60a5fa; }
-.nav-org-dot.caa    { background: #f87171; }
+.nav-org-dot.alpha    { background: #60a5fa; }
+.nav-org-dot.alphaca    { background: #f87171; }
 .nav-org-dot.shared { background: #9ca3af; }
 
 /* L2 group */
@@ -148,8 +148,8 @@ a:hover { text-decoration: underline; }
   font-size: 12px; font-weight: 700; letter-spacing: 0.5px; margin-right: 8px;
   vertical-align: middle;
 }
-.org-badge-aaa    { background: #003087; color: #fff; }
-.org-badge-caa    { background: #dc2626; color: #fff; }
+.org-badge-alpha    { background: #003087; color: #fff; }
+.org-badge-alphaca    { background: #dc2626; color: #fff; }
 .org-badge-shared { background: #6B7280; color: #fff; }
 
 /* ── Cards ── */
@@ -161,7 +161,7 @@ a:hover { text-decoration: underline; }
   background: var(--navy); color: #fff; padding: 12px 20px;
   font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 8px;
 }
-.card-header.caa-header { background: var(--red); }
+.card-header.alphaca-header { background: var(--red); }
 .card-body { padding: 20px; }
 
 /* ── Domain cards (home page) ── */
@@ -176,8 +176,8 @@ a:hover { text-decoration: underline; }
   transition: transform 0.15s, box-shadow 0.15s;
 }
 .domain-card:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
-.domain-card.org-aaa    { border-top-color: #003087; }
-.domain-card.org-caa    { border-top-color: #dc2626; }
+.domain-card.org-alpha    { border-top-color: #003087; }
+.domain-card.org-alphaca    { border-top-color: #dc2626; }
 .domain-card.org-shared { border-top-color: #6B7280; }
 .domain-card h3 { font-size: 15px; color: var(--navy); margin-bottom: 6px; }
 .domain-card .card-meta { font-size: 12px; color: #64748b; margin-bottom: 10px; }
@@ -235,17 +235,17 @@ a:hover { text-decoration: underline; }
 .aws         { background:#fff7ed; color:#c2410c; }
 .mulesoft    { background:#f5f3ff; color:#4c1d95; }
 .splunk      { background:#fdf4ff; color:#6b21a8; }
-/* AAA-specific */
-.aaa-app     { background:#fef2f2; color:#991b1b; }
+/* Alpha-specific */
+.alpha-app     { background:#fef2f2; color:#991b1b; }
 .grasshopper { background:#d1fae5; color:#065f46; }
 .mitchell    { background:#f5f3ff; color:#4c1d95; }
 .driveassist { background:#ecfdf5; color:#047857; }
 .verisk      { background:#f0f9ff; color:#075985; }
 .comenity    { background:#fef9c3; color:#713f12; }
 .experian    { background:#fff1f2; color:#9f1239; }
-/* CAA-specific */
-.caa-app     { background:#dc2626; color:#ffffff; }
-.caa-connect { background:#16a34a; color:#ffffff; }
+/* Alpha CA-specific */
+.alphaca-app     { background:#dc2626; color:#ffffff; }
+.alphaca-connect { background:#16a34a; color:#ffffff; }
 .genesys     { background:#fdf4ff; color:#7e22ce; }
 .fsra        { background:#1e40af; color:#ffffff; }
 
@@ -318,7 +318,7 @@ a:hover { text-decoration: underline; }
   box-shadow: 0 1px 4px rgba(0,0,0,0.07); min-width: 140px; text-align: center;
 }
 .stat-card .stat-num { font-size: 28px; font-weight: 700; color: var(--navy); }
-.stat-card .stat-num.caa-red { color: var(--red); }
+.stat-card .stat-num.alphaca-red { color: var(--red); }
 .stat-card .stat-label { font-size: 12px; color: #64748b; margin-top: 2px; }
 
 /* ── Footer ── */
@@ -331,7 +331,7 @@ a:hover { text-decoration: underline; }
 .text-sm { font-size: 12px; }
 .text-muted { color: #94a3b8; }
 
-/* AAA D3 Dispatch */
-.aaa-d3 { background:#1e3a5f; color:#ffffff; }
+/* Alpha D3 Dispatch */
+.alpha-d3 { background:#1e3a5f; color:#ffffff; }
 .bringg { background:#f0fdf4; color:#15803d; }
-.aaa-ace { background:#fff7ed; color:#c2410c; }
+.alpha-ace { background:#fff7ed; color:#c2410c; }

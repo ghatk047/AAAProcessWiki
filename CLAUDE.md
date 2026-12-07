@@ -1,8 +1,8 @@
-# AAA / CAA Process Wiki — Agent Constraints
+# Alpha Process Wiki — Agent Constraints
 
 ## Identity
-This repo hosts the AAA / CAA Business Process Wiki for SAP consulting.
-Primary reference: AAA Northeast + CSAA/ACG (AAA); CAA South Central Ontario (CAA).
+This repo hosts the Alpha Business Process Wiki for process reference.
+Primary reference: Alpha Northeast + CSAA/ACG (Alpha); Alpha Canada (Alpha CA).
 
 ## Hard Constraints
 - GitHub token: stored locally only — never commit to repo
@@ -19,7 +19,7 @@ Primary reference: AAA Northeast + CSAA/ACG (AAA); CAA South Central Ontario (CA
 
 ## PID Format
 {ORG}-{L1_CODE}-{L2_CODE}-{NN}
-Examples: AAA-IN-QU-01, CAA-CI-PO-03, SHARED-MB-EN-01
+Examples: ALPHA-IN-QU-01, ALPHACA-CI-PO-03, SHARED-MB-EN-01
 
 ## Repo
 https://github.com/ghatk047/AAAProcessWiki

@@ -1,4 +1,4 @@
-/* AAA / CAA Process Wiki -- wiki.js */
+/* Alpha Process Wiki -- wiki.js */
 (function () {
   'use strict';
 
